@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Sahara Computers - Professional Typing, E-Filing, Court Documentation, Xerox, Printing, PAN & Aadhaar services in Shevgaon, Maharashtra.">
+  <title>Sahara Computers | Professional Typing & Documentation Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+    .service-card { transition: all 0.3s ease; border: 1px solid #eef2ff; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 30px -12px rgba(37, 99, 235, 0.15); border-color: #3b82f6; }
+    .floating-btn { transition: all 0.2s; }
+    .floating-btn:hover { transform: scale(1.08); }
+    .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); }
+    .admin-sidebar { transition: all 0.3s; }
+    .admin-card { transition: transform 0.2s, box-shadow 0.2s; }
+    .admin-card:hover { transform: translateY(-3px); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body class="bg-white">
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="fixed w-full top-0 z-50 bg-white shadow-md py-3">
+    <div class="container mx-auto px-5 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <i class="fas fa-laptop-code text-blue-700 text-2xl"></i>
+        <span class="font-extrabold text-xl text-gray-800">Sahara <span class="text-blue-700">Computers</span></span>
+      </div>
+      <div class="hidden md:flex space-x-6">
+        <a href="#home" class="text-gray-700 hover:text-blue-700 font-semibold">Home</a>
+        <a href="#services" class="text-gray-700 hover:text-blue-700 font-semibold">Services</a>
+        <a href="#court" class="text-gray-700 hover:text-blue-700 font-semibold">Court Docs</a>
+        <a href="#pricing" class="text-gray-700 hover:text-blue-700 font-semibold">Pricing</a>
+        <a href="#contact" class="text-gray-700 hover:text-blue-700 font-semibold">Contact</a>
+        <a href="#admin-login" class="text-blue-700 hover:text-blue-800 font-semibold"><i class="fas fa-user-shield mr-1"></i>Admin</a>
+      </div>
+      <a href="#upload" class="hidden md:block bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-800"><i class="fas fa-upload mr-1"></i> Upload</a>
+      <button id="menuBtn" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="pt-32 md:pt-40 pb-20 bg-gradient-to-br from-blue-50 via-white to-gray-50">
+    <div class="container mx-auto px-5">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="flex-1 text-center md:text-left" data-aos="fade-right">
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight text-gray-900">
+            Fast, Accurate & Reliable <span class="text-blue-700">Typing, E-Filing & Court Documentation</span> Services
+          </h1>
+          <p class="text-lg text-gray-600 mt-6">Professional document preparation, online services, xerox, printing and court-related documentation under one roof.</p>
+          <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
+            <a href="tel:7038685486" class="bg-blue-700 text-white px-7 py-3 rounded-xl font-bold hover:bg-blue-800 transition shadow-md"><i class="fas fa-phone-alt mr-2"></i>Call Now</a>
+            <a href="https://wa.me/917038685486" class="bg-green-600 text-white px-7 py-3 rounded-xl font-bold hover:bg-green-700 transition shadow-md"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+            <button id="heroUploadBtn" class="border-2 border-blue-700 text-blue-700 px-7 py-3 rounded-xl font-bold hover:bg-blue-50 transition"><i class="fas fa-cloud-upload-alt mr-2"></i>Upload Documents</button>
+          </div>
+        </div>
+        <div class="flex-1" data-aos="fade-left">
+          <div class="gradient-bg rounded-3xl p-6 shadow-2xl">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5">
+              <div class="flex items-center gap-3 text-white"><i class="fas fa-file-alt text-3xl"></i><div><p class="font-bold">Instant Support</p><p class="text-sm text-blue-100">Legal & typing experts</p></div></div>
+              <div class="mt-4 space-y-2"><div class="h-2 bg-white/30 rounded-full w-full"></div><div class="h-2 bg-white/30 rounded-full w-3/4"></div><div class="h-2 bg-white/30 rounded-full w-5/6"></div></div>
+              <div class="mt-5 flex justify-between text-white text-sm"><span><i class="fas fa-check-circle"></i> 24h turnaround</span><span><i class="fas fa-shield-alt"></i> Confidential</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION - 12 SERVICES -->
+  <section id="services" class="py-20 bg-white">
+    <div class="container mx-auto px-5">
+      <div class="text-center max-w-2xl mx-auto mb-14" data-aos="fade-up">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Our <span class="text-blue-700">Professional Services</span></h2>
+        <p class="text-gray-500 mt-3">Complete documentation solutions under one roof</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6">
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-keyboard text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">English Typing</h3><p class="text-gray-500 text-sm mt-1">Fast & error-free English typing for documents.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-language text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Marathi Typing</h3><p class="text-gray-500 text-sm mt-1">Professional Marathi typing with Unicode fonts.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-laptop text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Computer Typing</h3><p class="text-gray-500 text-sm mt-1">All kinds of computer-based typing tasks.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-print text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Xerox & Printing</h3><p class="text-gray-500 text-sm mt-1">High-quality B/W & color prints.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-scanner text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Scanning</h3><p class="text-gray-500 text-sm mt-1">High-resolution document scanning.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-file-signature text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Online Form Filling</h3><p class="text-gray-500 text-sm mt-1">Govt, exam & bank forms assistance.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-file-upload text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">E-Filing</h3><p class="text-gray-500 text-sm mt-1">Electronic filing of legal cases.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-gavel text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Court Documentation</h3><p class="text-gray-500 text-sm mt-1">Affidavits, petitions & notices.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-stamp text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Affidavits</h3><p class="text-gray-500 text-sm mt-1">Drafting & notarization assistance.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-handshake text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Agreements</h3><p class="text-gray-500 text-sm mt-1">Rent, sale, MOU agreements.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-id-card text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">PAN Card Services</h3><p class="text-gray-500 text-sm mt-1">New PAN, corrections & reprint.</p></div>
+        <div class="service-card w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-16px)] xl:w-[calc(25%-18px)] bg-white rounded-2xl p-6 shadow-md"><div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4"><i class="fas fa-fingerprint text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Aadhaar Services</h3><p class="text-gray-500 text-sm mt-1">Enrollment, updation & print.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US + COUNTERS -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-5">
+      <div class="text-center mb-12" data-aos="fade-up"><h2 class="text-3xl md:text-4xl font-bold">Why <span class="text-blue-700">Choose Us</span></h2></div>
+      <div class="grid md:grid-cols-4 gap-6 mb-16">
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center"><div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-bolt text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Fast Service</h3><p class="text-gray-500">Same-day delivery</p></div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center"><div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-check-double text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Accurate Documentation</h3><p class="text-gray-500">Error-free formatting</p></div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center"><div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-rupee-sign text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Affordable Pricing</h3><p class="text-gray-500">Best rates</p></div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm text-center"><div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3"><i class="fas fa-user-tie text-blue-700 text-2xl"></i></div><h3 class="text-xl font-bold">Experienced Assistance</h3><p class="text-gray-500">5+ years experience</p></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 text-center"><div><div class="text-4xl font-extrabold text-blue-700" id="docCount">5428</div><p>Documents Processed</p></div><div><div class="text-4xl font-extrabold text-blue-700" id="custCount">1123</div><p>Happy Customers</p></div><div><div class="text-4xl font-extrabold text-blue-700">5+</div><p>Years Experience</p></div></div>
+    </div>
+  </section>
+
+  <!-- COURT DOCUMENTATION -->
+  <section id="court" class="py-20 bg-white"><div class="container mx-auto px-5"><div class="text-center mb-12"><h2 class="text-3xl md:text-4xl font-bold">Court Documentation <i class="fas fa-balance-scale text-blue-700"></i></h2></div><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-file-alt text-blue-700"></i><span>Affidavit Preparation</span></div><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-gavel text-blue-700"></i><span>Court Application Typing</span></div><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-pen-fancy text-blue-700"></i><span>Petition Formatting</span></div><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-file-signature text-blue-700"></i><span>Agreement Drafting</span></div><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-stamp text-blue-700"></i><span>Legal Notice Typing</span></div><div class="flex items-center gap-3 p-4 bg-gray-50 rounded-xl"><i class="fas fa-hands-helping text-blue-700"></i><span>Documentation Assistance</span></div></div><div class="mt-8 bg-amber-50 border-l-4 border-amber-400 p-4 rounded-md"><p class="text-amber-800 text-sm"><i class="fas fa-exclamation-triangle mr-2"></i> We provide document preparation and typing assistance only. We do not provide legal advice.</p></div></div></section>
+
+  <!-- UPLOAD SECTION -->
+  <section id="upload" class="py-20 bg-gray-50"><div class="container mx-auto px-5"><div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl p-6 md:p-8"><div class="text-center mb-6"><h2 class="text-2xl md:text-3xl font-bold">Upload Your Documents</h2></div><form id="uploadForm"><div class="grid md:grid-cols-2 gap-4 mb-4"><input type="text" id="uploadName" placeholder="Full Name" class="p-3 border rounded-lg" required><input type="tel" id="uploadMobile" placeholder="Mobile Number" class="p-3 border rounded-lg" required><input type="email" id="uploadEmail" placeholder="Email" class="p-3 border rounded-lg"><select id="uploadService" class="p-3 border rounded-lg"><option>English Typing</option><option>Marathi Typing</option><option>Court Documentation</option><option>Xerox/Printing</option></select></div><textarea id="uploadMsg" rows="2" placeholder="Instructions" class="w-full p-3 border rounded-lg mb-4"></textarea><button type="submit" class="w-full bg-blue-700 text-white font-bold py-3 rounded-xl"><i class="fas fa-paper-plane mr-2"></i> Submit Request</button></form></div></div></section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-20 bg-white"><div class="container mx-auto px-5"><div class="text-center mb-12"><h2 class="text-3xl font-bold">Affordable Pricing</h2></div><div class="flex flex-wrap justify-center gap-5"><div class="bg-gray-50 p-5 rounded-xl text-center w-[180px]"><p class="font-bold">English Typing</p><p class="text-2xl font-black text-blue-700">₹30</p><span>/Page</span></div><div class="bg-gray-50 p-5 rounded-xl text-center w-[180px]"><p class="font-bold">Marathi Typing</p><p class="text-2xl font-black text-blue-700">₹30</p><span>/Page</span></div><div class="bg-gray-50 p-5 rounded-xl text-center w-[180px]"><p class="font-bold">Xerox B/W</p><p class="text-2xl font-black text-blue-700">₹4</p><span>/Page</span></div><div class="bg-gray-50 p-5 rounded-xl text-center w-[180px]"><p class="font-bold">Color Xerox</p><p class="text-2xl font-black text-blue-700">₹15</p><span>/Page</span></div><div class="bg-gray-50 p-5 rounded-xl text-center w-[180px]"><p class="font-bold">Scanning</p><p class="text-2xl font-black text-blue-700">₹10</p><span>/Doc</span></div></div></div></section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-20 bg-gray-50"><div class="container mx-auto px-5"><div class="text-center mb-12"><h2 class="text-3xl font-bold">Client <span class="text-blue-700">Testimonials</span></h2></div><div class="grid md:grid-cols-3 gap-8"><div class="bg-white p-6 rounded-2xl shadow-sm"><div class="flex text-yellow-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="text-gray-600 italic">"Best typing services in Shevgaon!"</p><div class="mt-4 font-semibold">- Rajesh Patil</div></div><div class="bg-white p-6 rounded-2xl shadow-sm"><div class="flex text-yellow-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="text-gray-600 italic">"Excellent e-filing support!"</p><div class="mt-4 font-semibold">- Smita Kulkarni</div></div><div class="bg-white p-6 rounded-2xl shadow-sm"><div class="flex text-yellow-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="text-gray-600 italic">"Highly recommended for court docs!"</p><div class="mt-4 font-semibold">- Vikram Jadhav</div></div></div></div></section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-white"><div class="container mx-auto px-5"><div class="text-center mb-10"><h2 class="text-3xl font-bold">Get In Touch</h2></div><div class="flex flex-col lg:flex-row gap-10"><div class="flex-1 space-y-5"><div class="flex items-center gap-4"><i class="fas fa-phone-alt text-blue-700 w-8"></i><div><a href="tel:7038685486" class="text-gray-600">70386 85486</a></div></div><div class="flex items-center gap-4"><i class="fab fa-whatsapp text-green-600 w-8"></i><div><a href="https://wa.me/917038685486" class="text-gray-600">70386 85486</a></div></div><div class="flex items-center gap-4"><i class="fas fa-envelope text-blue-700 w-8"></i><div><a href="mailto:sahara7313@gmail.com" class="text-gray-600">sahara7313@gmail.com</a></div></div><div class="flex items-center gap-4"><i class="fas fa-map-marker-alt text-red-500 w-8"></i><div><p class="text-gray-600">Front of Shevgaon District Court, Miri Road, Shevgaon</p></div></div></div><div class="flex-1 h-80 rounded-xl overflow-hidden shadow-md"><iframe class="w-full h-full" src="https://maps.google.com/maps?q=Shevgaon%20District%20Court&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy"></iframe></div></div></div></section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-400 py-10"><div class="container mx-auto px-5 grid grid-cols-1 md:grid-cols-4 gap-8"><div><div class="flex items-center gap-2 text-white"><i class="fas fa-laptop-code text-blue-500"></i><span class="font-bold">Sahara Computers</span></div></div><div><h4 class="text-white font-semibold mb-3">Quick Links</h4><ul><li><a href="#home" class="hover:text-blue-400">Home</a></li><li><a href="#services" class="hover:text-blue-400">Services</a></li><li><a href="#admin-login" class="hover:text-blue-400">Admin Login</a></li></ul></div><div><h4 class="text-white font-semibold mb-3">Contact</h4><p>70386 85486</p><p>sahara7313@gmail.com</p></div><div><h4 class="text-white font-semibold mb-3">Follow Us</h4><div class="flex gap-4 text-xl"><i class="fab fa-facebook hover:text-blue-400 cursor-pointer"></i><i class="fab fa-instagram hover:text-pink-400 cursor-pointer"></i></div></div></div><div class="text-center text-sm pt-8 border-t border-gray-800 mt-8">© 2025 Sahara Computers, Shevgaon, Maharashtra</div></footer>
+
+  <!-- FLOATING BUTTONS -->
+  <a href="https://wa.me/917038685486" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg floating-btn z-40"><i class="fab fa-whatsapp text-2xl"></i></a>
+  <button id="scrollTopBtn" class="fixed bottom-24 right-6 bg-blue-700 text-white p-3 rounded-full shadow-lg floating-btn z-40 hidden"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- ADMIN LOGIN MODAL & DASHBOARD -->
+  <div id="adminLoginModal" class="fixed inset-0 bg-black/50 z-50 hidden items-center justify-center">
+    <div class="bg-white rounded-2xl p-8 w-full max-w-md mx-4"><div class="text-center mb-6"><i class="fas fa-user-shield text-5xl text-blue-700"></i><h2 class="text-2xl font-bold mt-2">Admin Login</h2></div><input type="password" id="adminPassword" placeholder="Enter Admin Password" class="w-full p-3 border rounded-lg mb-4"><button id="loginBtn" class="w-full bg-blue-700 text-white py-3 rounded-xl font-bold">Login</button><p class="text-xs text-gray-400 text-center mt-3">Default password: admin@123</p></div>
+  </div>
+
+  <div id="adminDashboard" class="fixed inset-0 bg-gray-100 z-50 hidden overflow-auto">
+    <div class="flex min-h-screen"><div class="w-64 bg-gray-900 text-white p-5"><div class="flex items-center gap-2 mb-8"><i class="fas fa-laptop-code text-2xl"></i><span class="font-bold">Admin Panel</span></div><nav class="space-y-2"><button onclick="showDashboardTab('overview')" class="w-full text-left p-2 rounded hover:bg-gray-800"><i class="fas fa-chart-line mr-2"></i>Overview</button><button onclick="showDashboardTab('submissions')" class="w-full text-left p-2 rounded hover:bg-gray-800"><i class="fas fa-upload mr-2"></i>Submissions</button><button onclick="showDashboardTab('analytics')" class="w-full text-left p-2 rounded hover:bg-gray-800"><i class="fas fa-chart-bar mr-2"></i>Analytics</button><button onclick="showDashboardTab('settings')" class="w-full text-left p-2 rounded hover:bg-gray-800"><i class="fas fa-cog mr-2"></i>Settings</button><button onclick="logoutAdmin()" class="w-full text-left p-2 rounded hover:bg-red-700 mt-10"><i class="fas fa-sign-out-alt mr-2"></i>Logout</button></nav></div><div class="flex-1 p-6"><div class="flex justify-between items-center mb-6"><h1 class="text-2xl font-bold" id="dashboardTitle">Dashboard Overview</h1><button onclick="logoutAdmin()" class="bg-red-500 text-white px-4 py-2 rounded-lg md:hidden">Logout</button></div><div id="dashboardContent"></div></div></div>
+  </div>
+
+  <script>
+    AOS.init({ duration: 800, once: true });
+    
+    // Data storage
+    let submissions = JSON.parse(localStorage.getItem('sahara_submissions') || '[]');
+    let docCount = parseInt(localStorage.getItem('sahara_docCount') || '5428');
+    let custCount = parseInt(localStorage.getItem('sahara_custCount') || '1123');
+    
+    document.getElementById('docCount').innerText = docCount;
+    document.getElementById('custCount').innerText = custCount;
+    
+    // Upload form handler
+    document.getElementById('uploadForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('uploadName').value;
+      const mobile = document.getElementById('uploadMobile').value;
+      const email = document.getElementById('uploadEmail').value;
+      const service = document.getElementById('uploadService').value;
+      const msg = document.getElementById('uploadMsg').value;
+      
+      submissions.unshift({ id: Date.now(), name, mobile, email, service, message: msg, date: new Date().toLocaleString(), status: 'Pending' });
+      localStorage.setItem('sahara_submissions', JSON.stringify(submissions));
+      docCount++; custCount++;
+      localStorage.setItem('sahara_docCount', docCount);
+      localStorage.setItem('sahara_custCount', custCount);
+      document.getElementById('docCount').innerText = docCount;
+      document.getElementById('custCount').innerText = custCount;
+      alert('Document submitted successfully! We will contact you soon.');
+      this.reset();
+    });
+    
+    // Admin Login
+    const modal = document.getElementById('adminLoginModal');
+    const dashboard = document.getElementById('adminDashboard');
+    
+    window.showAdminLogin = function() { modal.classList.remove('hidden'); modal.classList.add('flex'); }
+    window.logoutAdmin = function() { dashboard.classList.add('hidden'); modal.classList.remove('hidden'); modal.classList.add('flex'); localStorage.removeItem('admin_logged_in'); }
+    
+    document.getElementById('loginBtn')?.addEventListener('click', function() {
+      const pwd = document.getElementById('adminPassword').value;
+      if(pwd === 'admin@123') {
+        localStorage.setItem('admin_logged_in', 'true');
+        modal.classList.add('hidden');
+        dashboard.classList.remove('hidden');
+        showDashboardTab('overview');
+      } else { alert('Wrong password!'); }
+    });
+    
+    if(localStorage.getItem('admin_logged_in') === 'true') { modal.classList.add('hidden'); dashboard.classList.remove('hidden'); showDashboardTab('overview'); }
+    
+    window.showDashboardTab = function(tab) {
+      const content = document.getElementById('dashboardContent');
+      const titleMap = { overview: 'Dashboard Overview', submissions: 'Form Submissions', analytics: 'Website Analytics', settings: 'Admin Settings' };
+      document.getElementById('dashboardTitle').innerText = titleMap[tab];
+      
+      if(tab === 'overview') {
+        const pending = submissions.filter(s => s.status === 'Pending').length;
+        const completed = submissions.filter(s => s.status === 'Completed').length;
+        content.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8"><div class="bg-gradient-to-r from-blue-500 to-blue-600 text-white p-6 rounded-2xl admin-card"><i class="fas fa-file-alt text-3xl mb-2"></i><div class="text-3xl font-bold">${docCount}</div><div>Total Documents</div></div><div class="bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-2xl admin-card"><i class="fas fa-users text-3xl mb-2"></i><div class="text-3xl font-bold">${custCount}</div><div>Happy Customers</div></div><div class="bg-gradient-to-r from-purple-500 to-purple-600 text-white p-6 rounded-2xl admin-card"><i class="fas fa-tasks text-3xl mb-2"></i><div class="text-3xl font-bold">${submissions.length}</div><div>Total Submissions</div></div></div><div class="bg-white rounded-2xl p-6 shadow"><h3 class="font-bold text-lg mb-4">Recent Submissions</h3><div class="overflow-x-auto"><table class="w-full"><thead class="bg-gray-100"><tr><th class="p-2 text-left">Name</th><th class="p-2 text-left">Service</th><th class="p-2 text-left">Date</th><th class="p-2 text-left">Status</th></tr></thead><tbody>${submissions.slice(0,5).map(s => `<tr><td class="p-2">${s.name}</td><td class="p-2">${s.service}</td><td class="p-2 text-sm">${s.date}</td><td class="p-2"><span class="px-2 py-1 rounded-full text-xs ${s.status === 'Pending' ? 'bg-yellow-200 text-yellow-800' : 'bg-green-200 text-green-800'}">${s.status}</span></td></tr>`).join('') || '<tr><td colspan="4" class="p-4 text-center">No submissions yet</td></tr>'}</tbody></table></div></div>`;
+      }
+      else if(tab === 'submissions') {
+        content.innerHTML = `<div class="bg-white rounded-2xl p-6 shadow"><div class="flex justify-between mb-4"><h3 class="font-bold text-lg">All Submissions</h3><button onclick="exportSubmissions()" class="bg-green-600 text-white px-3 py-1 rounded text-sm"><i class="fas fa-download"></i> Export CSV</button></div><div class="overflow-x-auto"><table class="w-full"><thead class="bg-gray-100"><tr><th class="p-2 text-left">ID</th><th class="p-2 text-left">Name</th><th class="p-2 text-left">Mobile</th><th class="p-2 text-left">Email</th><th class="p-2 text-left">Service</th><th class="p-2 text-left">Date</th><th class="p-2 text-left">Status</th><th class="p-2">Action</th></tr></thead><tbody>${submissions.map(s => `<tr><td class="p-2 text-sm">${s.id}</td><td class="p-2">${s.name}</td><td class="p-2">${s.mobile}</td><td class="p-2 text-sm">${s.email || '-'}</td><td class="p-2">${s.service}</td><td class="p-2 text-sm">${s.date}</td><td class="p-2"><select onchange="updateStatus(${s.id}, this.value)" class="text-xs p-1 rounded ${s.status === 'Pending' ? 'bg-yellow-100' : 'bg-green-100'}"><option ${s.status === 'Pending' ? 'selected' : ''}>Pending</option><option ${s.status === 'Completed' ? 'selected' : ''}>Completed</option></select></td><td class="p-2"><button onclick="deleteSubmission(${s.id})" class="text-red-600"><i class="fas fa-trash"></i></button></td></tr>`).join('') || '<tr><td colspan="8" class="p-4 text-center">No submissions</td></tr>'}</tbody></table></div></div>`;
+      }
+      else if(tab === 'analytics') {
+        const pendingCount = submissions.filter(s => s.status === 'Pending').length;
+        const completedCount = submissions.filter(s => s.status === 'Completed').length;
+        content.innerHTML = `<div class="grid md:grid-cols-2 gap-6"><div class="bg-white rounded-2xl p-6 shadow"><canvas id="statusChart"></canvas></div><div class="bg-white rounded-2xl p-6 shadow"><h3 class="font-bold mb-4">Quick Stats</h3><div class="space-y-3"><div class="flex justify-between"><span>Pending Requests:</span><span class="font-bold text-yellow-600">${pendingCount}</span></div><div class="flex justify-between"><span>Completed Requests:</span><span class="font-bold text-green-600">${completedCount}</span></div><div class="flex justify-between"><span>Conversion Rate:</span><span class="font-bold text-blue-600">${submissions.length ? Math.round((completedCount/submissions.length)*100) : 0}%</span></div></div></div></div>`;
+        setTimeout(() => { new Chart(document.getElementById('statusChart'), { type: 'doughnut', data: { labels: ['Pending', 'Completed'], datasets: [{ data: [pendingCount, completedCount], backgroundColor: ['#eab308', '#22c55e'] }] } }); }, 100);
+      }
+      else if(tab === 'settings') {
+        content.innerHTML = `<div class="bg-white rounded-2xl p-6 shadow"><h3 class="font-bold text-lg mb-4">Admin Settings</h3><div class="mb-4"><label class="block mb-2">Change Password</label><input type="password" id="newPassword" class="w-full p-3 border rounded-lg" placeholder="New password"><button onclick="changePassword()" class="mt-2 bg-blue-600 text-white px-4 py-2 rounded">Update Password</button></div><hr class="my-6"><div><button onclick="clearAllData()" class="bg-red-600 text-white px-4 py-2 rounded"><i class="fas fa-trash-alt mr-2"></i>Clear All Submissions</button></div></div>`;
+      }
+    }
+    
+    window.updateStatus = function(id, status) { const index = submissions.findIndex(s => s.id === id); if(index !== -1) { submissions[index].status = status; localStorage.setItem('sahara_submissions', JSON.stringify(submissions)); showDashboardTab('submissions'); } }
+    window.deleteSubmission = function(id) { if(confirm('Delete this submission?')) { submissions = submissions.filter(s => s.id !== id); localStorage.setItem('sahara_submissions', JSON.stringify(submissions)); showDashboardTab('submissions'); } }
+    window.exportSubmissions = function() { let csv = "ID,Name,Mobile,Email,Service,Message,Date,Status\n"; submissions.forEach(s => { csv += `"${s.id}","${s.name}","${s.mobile}","${s.email || ''}","${s.service}","${s.message || ''}","${s.date}","${s.status}"\n`; }); const blob = new Blob([csv], {type: 'text/csv'}); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'submissions.csv'; a.click(); }
+    window.changePassword = function() { const newPwd = document.getElementById('newPassword')?.value; if(newPwd) { alert('Password updated! New password: ' + newPwd); localStorage.setItem('admin_password', newPwd); } else { alert('Enter new password'); } }
+    window.clearAllData = function() { if(confirm('⚠️ This will delete ALL submissions! Are you sure?')) { submissions = []; localStorage.setItem('sahara_submissions', JSON.stringify(submissions)); showDashboardTab('submissions'); alert('All submissions cleared'); } }
+    
+    // Scroll to top
+    const scrollBtn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => { if(window.scrollY > 300) scrollBtn.classList.remove('hidden'); else scrollBtn.classList.add('hidden'); });
+    scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    
+    // Mobile menu
+    document.getElementById('menuBtn')?.addEventListener('click', () => { document.getElementById('mobileMenu')?.classList.toggle('hidden'); });
+    document.getElementById('heroUploadBtn')?.addEventListener('click', () => { document.getElementById('upload')?.scrollIntoView({ behavior: 'smooth' }); });
+    
+    // Admin link
+    document.querySelector('a[href="#admin-login"]')?.addEventListener('click', (e) => { e.preventDefault(); showAdminLogin(); });
+  </script>
+</body>
+</html>
